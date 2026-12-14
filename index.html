@@ -44,7 +44,7 @@
       <div class="hero">
         <p class="mission-tag">Квест-расследование</p>
         <h1 class="hero-brand">Анти-Скам</h1>
-        <p class="hero-lead">Скам-Мастер снова в сети и охотится на школьников. Помоги разоблачить его схемы!</p>
+        <p class="hero-lead">Привет, агент! Скам-Мастер снова в сети и охотится на школьников. Помоги разоблачить его схемы. Готов?</p>
 
         <div class="villain-card" aria-hidden="true">
           <div class="villain-avatar">👾</div>
@@ -68,7 +68,7 @@
           <li>Тебе пришлют <strong>7 улик</strong> — ситуации из жизни.</li>
           <li>Выбери одно действие — как в чате с ботом.</li>
           <li>Сразу увидишь, верно ли ответил, и короткое объяснение.</li>
-          <li>В финале получишь <strong>карточку безопасности</strong> и памятку <strong>5–3–1</strong>.</li>
+          <li>В финале получишь <strong>карточку безопасности</strong> с 3 главными правилами.</li>
         </ol>
         <div class="rule-pause">
           <span class="rule-pause-badge">Правило «Пауза»</span>
@@ -112,6 +112,7 @@
       <div class="finale">
         <p class="mission-tag success-tag">Миссия выполнена!</p>
         <h2>Ты разоблачил Скам-Мастера</h2>
+        <p class="finale-lead">Вот твоя «Карточка безопасности» с 3 главными правилами!</p>
         <p class="finale-score">Верных ответов: <strong id="finalScore">0</strong> из 7</p>
 
         <div class="security-card">
@@ -123,48 +124,9 @@
           </ul>
         </div>
 
-        <div class="memo">
-          <h3>Памятка «5–3–1»</h3>
-          <div class="memo-grid">
-            <div class="memo-block">
-              <span class="memo-num">5</span>
-              <h4>Признаков мошенника</h4>
-              <ul>
-                <li>Спешка и давление</li>
-                <li>Запугивание</li>
-                <li>Обещание больших денег</li>
-                <li>Просьба сообщить коды из СМС</li>
-                <li>Сообщение от «друга», «мамы», «школы»</li>
-              </ul>
-            </div>
-            <div class="memo-block">
-              <span class="memo-num">3</span>
-              <h4>Правила</h4>
-              <ul>
-                <li>Не сообщай коды из СМС</li>
-                <li>Если просят деньги — звони по номеру из контактов</li>
-                <li>Не открывай странные ссылки</li>
-              </ul>
-            </div>
-            <div class="memo-block">
-              <span class="memo-num">1</span>
-              <h4>Если обманули</h4>
-              <ul>
-                <li>Расскажи родителям</li>
-                <li>Сообщи учителю</li>
-                <li>Не скрывай — действуй</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <blockquote class="chant">
-          <p>Код из СМС — никому не давай,<br />Скам-Мастера ты побеждай!</p>
-        </blockquote>
-
         <div class="cta-row">
-          <button class="btn btn-primary" type="button" data-action="restart">Пройти ещё раз</button>
-          <button class="btn btn-ghost" type="button" data-action="home">На главную</button>
+          <button class="btn btn-primary" type="button" data-action="home">Завершить</button>
+          <button class="btn btn-ghost" type="button" data-action="restart">Пройти ещё раз</button>
         </div>
       </div>
     </section>

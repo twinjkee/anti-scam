@@ -531,6 +531,15 @@ main {
   text-align: center;
 }
 
+.finale-lead {
+  margin: 0 auto 12px;
+  max-width: 36ch;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
 .finale-score {
   margin: 0 0 24px;
   font-size: 1.1rem;
